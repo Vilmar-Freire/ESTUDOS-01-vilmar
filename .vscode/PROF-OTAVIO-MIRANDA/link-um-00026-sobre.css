@@ -2,3 +2,35 @@ body{
     background-color: #a88547;
 }
 
+html{
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+.pai{
+    width: 100vh;
+    height: 100vh;
+    height: 30rem;
+    background: yellow;
+    overflow: hidden;
+}
+
+p{
+    font-size: 1.6rem;
+}
+
+.color-one {
+    background: turquoise;
+}
+
+.color-two {
+    background: violet;
+}
+
+.color-four{
+    background: orange;
+}
