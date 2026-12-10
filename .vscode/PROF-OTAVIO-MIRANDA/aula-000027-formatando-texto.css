@@ -17,3 +17,65 @@ header {
     height: 80px;
     background-color: blueviolet;
 }
+
+.wraper {
+    display: flex;
+    align-items: center;
+    margin-left: 50px;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 75px;
+    height: 75px;
+    border-radius: 100%;
+    background-color: #61613d;
+}
+
+.logo h2 {
+    color: rgb(7, 3, 3);
+    font-family: sans-serif;
+}
+
+.title {
+    margin-left: 40px;
+}
+
+.title h2 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: rgb(255, 102, 0);
+}
+
+.navegation {
+    display: flex;
+}
+
+.navegation li {
+    margin: 40px;
+    content: flex-end;
+    list-style: none;
+}
+
+.navegation li a {
+    text-decoration: none;
+    font-size: 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: aliceblue;
+}
+
+.navegation li a:hover {
+    color: chartreuse;
+}
+
+/*TRABALHANDO COM FORMATAÇÃO DE TEXTO.*/
+.vida {
+    font-size: 15px;
+    font-style: italic;
+    color:  aliceblue;
+    background-color: red;
+}
+
+
+
