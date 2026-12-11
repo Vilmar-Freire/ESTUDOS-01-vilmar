@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+    background-color: #77bb99;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    color: white;
+    justify-content: space-around;
+    width: 100%;
+    height: 80px;
+    background-color: #391313;
+}
+
+.wraper {
+    display: flex;
+    align-items: center;
+    margin-left: 20px;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 75px;
+    height: 75px;
+    border-radius: 100%;
+    background-color: #2F4F4F;
+}
+
+.logo h2 {
+    color:  rgba(202, 175, 255, 0.51);
+    font-family: cursive;
+}
+
+.title {
+    margin-left: 40px;
+}
+
+.title h2 {
+    font-family: cursive;
+    color: rgb(255, 155, 0);
+}
+
+.navegation {
+    display: flex;
+}
+
+.navegation li {
+    margin: 30px;
+    justify-content: flex-end;
+    list-style: none;
+}
+
+.navegation li a {
+    text-decoration: none;
+    font-size: 20px;
+    font-family: monospace;
+    color: aliceblue;
+}
+
+.navegation li a:hover {
+    background-color: #4951F5;
+    color: #F54996;
+}
+
+/*AULA-000028-POSITION-RELATIVE-ABSOLUTE.*/
+
+.pai {}
+
+.filha1, .filha2 {
+    width: 300px;
+    height: 300px;
+    background: rgba(255, 0, 0, 0.5);
+    /*margin: 10px;*/
+    position: static;
+}
+
+.filha2 {
+    background: greenyellow;
+    float: left;
+}
+
+.filha1 {
+    /*position: relative;*/
+    position: absolute;
+    /*top: 50px;
+    left: 50px;
+    width: 100%;
+    height: 100%;*/
+    top: 100px;
+    left: 200px;
+}
