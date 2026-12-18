@@ -30,6 +30,7 @@ ul li a {
     display: block;
     position:relative;
     padding: 4px;
+    display: block;
 }
 
 ul:hover li a {
@@ -60,3 +61,4 @@ ul li a:hover::before {
     transform: scaleX(1);
     transition: transform 0.2s;
 }
+
